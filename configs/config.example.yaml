@@ -1,0 +1,9 @@
+paths:
+  yolo_weights: models/yolo11n_best.pt
+  resnet_weights: models/resnet50_balanced_best.pth
+  classes: results/classes.json
+inference:
+  image_size: 640
+  detection_confidence: 0.25
+  nms_iou: 0.50
+  classifier_image_size: 224
